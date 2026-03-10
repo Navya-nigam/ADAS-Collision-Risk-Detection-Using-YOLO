@@ -1,0 +1,7 @@
+__pycache__/
+.ipynb_checkpoints/
+*.pt
+*.csv
+runs/*
+!runs/sample_outputs/
+.DS_Store
